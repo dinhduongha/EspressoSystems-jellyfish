@@ -19,7 +19,7 @@ parallel = ["jf-signature/parallel"]
 ark-std = { workspace = true }
 digest = { version = "0.10.1", default-features = false, features = ["alloc"] }
 displaydoc = { workspace = true }
-jf-signature = { git = "https://github.com/EspressoSystems/jellyfish", branch = "ab/ark-0.6", default-features = false, features = ["bls"] }
+jf-signature = { git = "https://github.com/EspressoSystems/jellyfish", branch = "ab/ark-0.6", default-features = false, features = ["bls", "bls12-381"] }
 serde = { workspace = true }
 sha2 = { workspace = true }
 zeroize = { workspace = true }
